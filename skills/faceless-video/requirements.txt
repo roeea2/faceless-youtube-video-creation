@@ -1,0 +1,11 @@
+# Stage 2 (transcribe.py) — local Whisper transcription.
+# Whisper pulls in torch automatically. First run downloads the model (~1.5 GB) and caches it.
+openai-whisper>=20231117
+
+# Stages 2 & 4 also need the ffmpeg + ffprobe CLI on your PATH — install those with your
+# system package manager, NOT pip (see SETUP.md §3).
+
+# Stage 5 (youtube_upload.py) — OPTIONAL, only if you upload to YouTube from here.
+# Stage 1.5 (elevenlabs_tts.py) needs no packages (stdlib + the ffmpeg CLI).
+google-api-python-client>=2.0.0
+google-auth-oauthlib>=1.0.0

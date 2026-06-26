@@ -1,0 +1,35 @@
+# ── Secrets / credentials — NEVER commit ──────────────────────────────
+.elevenlabs_key
+*.key
+client_secret*.json
+youtube_token.json
+.elevenlabs_voice.json
+.env
+*.pem
+
+# ── Working media & generated outputs (run artifacts, not source) ─────
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.srt
+*.vtt
+my voice/
+voice/
+images/
+
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── OS ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
